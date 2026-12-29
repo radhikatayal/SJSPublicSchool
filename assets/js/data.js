@@ -112,30 +112,6 @@ window.schoolData = Object.freeze({
               ]
             ]
           }
-        },
-        {
-          id: "fee-structure-2025-2026",
-          title: "Fee Structure 2025-2026",
-          paragraphs: [
-            "The 2025-2026 fee structure can be collected from the school office or requested through the enquiry page."
-          ],
-          details: [
-            {
-              label: "Availability",
-              value: "Previous-session fee sheet is available on request."
-            },
-            {
-              label: "Support",
-              value: "Parents can contact the school office for the 2025-2026 fee details."
-            }
-          ],
-          actions: [
-            {
-              label: "Send Enquiry",
-              href: "enquiry.html",
-              variant: "secondary"
-            }
-          ]
         }
       ]
     },
