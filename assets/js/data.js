@@ -353,7 +353,7 @@ window.schoolData = Object.freeze({
       },
       {
         title: "Copy of valid Fire Safety Certificate issued by the competent authority",
-        href: "Documents/Fire.pdf",
+        href: "Documents/sjs school noc.pdf",
         actionLabel: "📄 Download PDF",
         newTab: true
       },
