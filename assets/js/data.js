@@ -257,7 +257,7 @@ window.schoolData = Object.freeze({
       name: "Dr. Prashant Gupta",
       role: "Principal",
       homeDisplayName: "Er. Ashok Kumar Tayal",
-      homeDisplayQualification: "Enginneer",
+      homeDisplayQualification: "Engineer",
       homeRole: "ChairMan",
       qualification: "M.Com, Ph.D, B.Ed, PGDBM"
     },
@@ -423,15 +423,15 @@ window.schoolData = Object.freeze({
     infrastructure: [
       {
         label: "Total Campus Area of the School (in Square Mtr)",
-        value: "Available on request"
+        value: "13,070 sq m"
       },
       {
         label: "No. and Size of the Class Rooms (in Sq Ft / Mtr)",
-        value: "Available on request"
+        value: "47 rooms, 500 sq ft each"
       },
       {
         label: "No. and Size of Laboratories Including Computer Labs (in Sq Mtr)",
-        value: "Available on request"
+        value: "6 laboratories and 1 computer lab, 92 sq m each"
       },
       {
         label: "Internet Facility (Y/N)",
@@ -439,11 +439,11 @@ window.schoolData = Object.freeze({
       },
       {
         label: "No. of Girls Toilets",
-        value: "Available on request"
+        value: "19"
       },
       {
         label: "No. of Boys Toilets",
-        value: "Available on request"
+        value: "28"
       },
       {
         label: "Link of Infrastructure of the School",
