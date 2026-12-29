@@ -319,7 +319,9 @@ window.schoolData = Object.freeze({
       },
       {
         title: "Copies of Recognition Certificate under RTE Act 2009 and its renewal, if applicable",
-        status: "Available on request"
+        href: "Documents/1.pdf",
+        actionLabel: "📄 Download PDF",
+        newTab: true
       },
       {
         title: "Copy of valid Building Safety Certificate as per the National Building Code",
