@@ -295,7 +295,7 @@
       `;
     });
 
-    renderCards("#home-leadership", schoolData.leadership, (item) => {
+    renderCards("#home-leadership", schoolData.leadership.slice(0, 1), (item) => {
       return `
         <article class="leader-card" data-reveal>
           <p class="staff-role">${escapeHtml(item.homeRole || item.role)}</p>
